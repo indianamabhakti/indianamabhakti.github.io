@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Indianama Bhakti</title>
+  <meta name="description" content="Support Indianama Bhakti and help us create devotional music and videos.">
+  <style>
+    :root { color-scheme: dark; --bg:#09131f; --card:#122235; --line:#2c4e6b; --accent:#f0b35b; --text:#edf5fb; --muted:#abc0d1; }
+    * { box-sizing:border-box; } body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px; font-family:system-ui,-apple-system,Segoe UI,sans-serif; background:radial-gradient(circle at top,#1b3851,var(--bg) 60%); color:var(--text); }
+    main { width:min(680px,100%); } .brand { text-align:center; margin-bottom:24px; } .mark { width:72px; height:72px; margin:auto; display:grid; place-items:center; border:1px solid #e0a64c; border-radius:50%; color:#f7c66f; font-size:28px; font-weight:700; background:#182c3e; }
+    h1 { margin:14px 0 8px; font-size:clamp(28px,6vw,44px); } .lead { margin:0 auto; color:var(--muted); max-width:520px; line-height:1.6; }
+    .card { background:rgba(18,34,53,.94); border:1px solid var(--line); border-radius:16px; padding:24px; box-shadow:0 18px 60px #0005; } .card + .card { margin-top:14px; }
+    .choice { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px 0; border-bottom:1px solid #294158; } .choice:last-child { border-bottom:0; padding-bottom:0; } .choice h2 { margin:0 0 5px; font-size:19px; } .choice p { margin:0; color:var(--muted); line-height:1.45; font-size:14px; }
+    a.button { display:inline-block; white-space:nowrap; padding:11px 16px; border-radius:9px; text-decoration:none; font-weight:700; color:#16120b; background:var(--accent); } a.button.secondary { color:var(--text); background:#234765; border:1px solid #47799d; }
+    .note { color:var(--muted); line-height:1.55; font-size:13px; text-align:center; margin-top:18px; } footer { text-align:center; color:#7692a8; font-size:12px; margin-top:20px; }
+    @media (max-width:560px) { .choice { align-items:flex-start; flex-direction:column; } a.button { width:100%; text-align:center; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="brand">
+      <div class="mark" aria-hidden="true">ॐ</div>
+      <h1>Support Indianama Bhakti</h1>
+      <p class="lead">Your support helps us create devotional music, aartis, lyrics, and peaceful videos for the community.</p>
+    </header>
+    <section class="card" aria-label="Support options">
+      <div class="choice">
+        <div><h2>Make a one-time contribution</h2><p>Use our branded payment page. Choose UPI, card, or another available method.</p></div>
+        <!-- Replace this URL after the branded merchant/payment page is created. -->
+        <a class="button" href="PAYMENT_PAGE_URL" rel="noopener">Support once</a>
+      </div>
+      <div class="choice">
+        <div><h2>Become a monthly supporter</h2><p>Help sustain the channel with a recurring contribution and supporter updates.</p></div>
+        <!-- Replace this URL after the Patreon page is created. -->
+        <a class="button secondary" href="PATREON_URL" rel="noopener">Support monthly</a>
+      </div>
+    </section>
+    <section class="card">
+      <p class="note">Thank you for helping Indianama Bhakti continue this work. Please verify the recipient name shown by your payment provider before confirming any payment.</p>
+    </section>
+    <footer>Indianama Bhakti · Devotional music and videos</footer>
+  </main>
+</body>
+</html>
